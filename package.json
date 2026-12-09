@@ -1,0 +1,21 @@
+{
+  "name": "npm-lock-drift-check",
+  "version": "1.0.0",
+  "description": "Detect package.json and package-lock.json drift.",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "npm-lock-drift-check": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/audit.js && node --check bin/cli.js && npm test"
+  }
+}
